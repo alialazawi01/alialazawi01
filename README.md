@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hey, I'm Ali 👋
 
-<!--
-**alialazawi01/alialazawi01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering student at BTH, graduating June 2026. I build backend systems, CI/CD pipelines, and AI tooling mostly Python, C++ and a bit of Java/Scala.
 
-Here are some ideas to get you started:
+Currently finishing my bachelor's thesis at **Ericsson**, benchmarking an internal actor framework on the JVM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Experience
+
+- 🏢 **Ericsson** — Integrated AI into a CI pipeline to auto-analyze build failures; built Jenkins pipelines for a team of 11
+- 💼 **Lysa** — Replaced an Excel-based access system with an internal web portal (Spring Boot + PostgreSQL)
+- 🤖 **Affärsverken** — Built a RAG-based AI chatbot using OpenAI + HuggingFace embedding models
+
+---
+
+## Tech stack
+
+**Languages:** Python · Java · C++ · Scala · JavaScript · SQL  
+**Backend:** Spring Boot · Node.js · Express  
+**Cloud & DevOps:** AWS (EC2, S3, Lambda) · Docker · Jenkins · Kubernetes  
+**Databases:** PostgreSQL · MariaDB · MongoDB  
+
+---
+
+## What I'm working on
+
+- 📊 Bachelor's thesis — JVM performance benchmarking (Scala, Docker)
+- 🔍 Actively looking for backend / DevOps / AI roles in Gothenburg or Malmö/Lund after June 2026
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Al--Azawi-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ali-al-azawi-a076bb223/)
+
