@@ -25,12 +25,6 @@ Currently finishing my bachelor's thesis at **Ericsson**, benchmarking an intern
 
 ---
 
-## Top languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alialazawi01&layout=compact&theme=default&hide_border=true)
-
----
-
 ## What I'm working on
 
 🔨 Currently: Benchmarking JVM actor frameworks @ Ericsson  
