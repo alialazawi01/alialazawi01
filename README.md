@@ -4,8 +4,6 @@
 
 Software engineering student at BTH, graduating June 2026. I build backend systems, CI/CD pipelines, and AI tooling — mostly Python, Java, and Scala.
 
-Currently finishing my bachelor's thesis at **Ericsson**, benchmarking an internal actor framework on the JVM.
-
 ---
 
 ## Experience
@@ -27,8 +25,8 @@ Currently finishing my bachelor's thesis at **Ericsson**, benchmarking an intern
 
 ## What I'm working on
 
-🔨 Currently: Benchmarking JVM actor frameworks @ Ericsson  
-📍 Next: Open to backend / DevOps / AI roles in Gothenburg or Malmö/Lund after June 2026
+🔨 Currently: Random projects to further develop my skills and knowledge
+📍 Next: Open to backend / DevOps / AI roles
 
 ---
 
